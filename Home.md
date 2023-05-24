@@ -1,1 +1,4 @@
-Welcome to the seahorn wiki!
+Welcome to the SeaHorn wiki!
+
+- [Tutorials](Tutorial)
+- [Documentation](Tutorial)
