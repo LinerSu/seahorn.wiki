@@ -1,4 +1,4 @@
 Welcome to the SeaHorn wiki!
 
-- [Tutorials](Tutorial)
-- [Documentation](Tutorial)
+- [Tutorials](https://github.com/LinerSu/seahorn/wiki/Tutorials)
+- [Documentation](https://github.com/LinerSu/seahorn/wiki/Documents)
