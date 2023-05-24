@@ -1,2 +1,0 @@
-- [Tutorials](Tutorial)
-- [Documentation](Tutorial)
